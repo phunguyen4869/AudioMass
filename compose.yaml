@@ -2,6 +2,6 @@ services:
   audiomass:
     image: nginx:stable-alpine
     ports:
-      - "127.0.0.1:440:440"
+      - "440:440"
     volumes:
       - ./src:/usr/share/nginx/html:ro
