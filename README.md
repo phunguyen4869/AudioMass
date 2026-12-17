@@ -13,6 +13,14 @@ AudioMass now ships with a full multitrack mode -- layer multiple tracks, drag c
 ---
 
 ## Getting it to Run!
+
+### Docker Compose
+
+Run `docker compose up -d` from the repository root, then open [http://localhost:440/](http://localhost:440/).
+Run `docker compose down` to stop the server.
+
+### Go or Python
+
 1. please checkout this repo (or download it as zip)
 2. navigate to it through your favorite CLI, then access the ```src``` dir
 3. Run ```go run audiomass-server.go```  -  or if you do not have golang installed, you can use a simple python webserver by running ```python audiomass-server.py```
